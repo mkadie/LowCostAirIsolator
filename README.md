@@ -65,10 +65,10 @@ If you build on this work, please keep the attribution.
 
 ## License
 
-Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — free to use, share, and adapt for **non-commercial** purposes with attribution. Commercial use requires permission (contact TSSFAA). See [`LICENSE`](./LICENSE).
+Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — free to use, share, and adapt for **non-commercial** purposes with attribution. You can build it, fix it and modify it. You can't sell it, or use it commercially, without talking to us. A for-profit care facility needs to license the design or buy licensed devices: main@tssfaa.com. See [`LICENSE`](./LICENSE) and [`NOTICE.md`](./NOTICE.md).
 
-> Note on terminology: a **non-commercial** license makes the project **free and source-available**, but it is not "open source" in the strict [OSI](https://opensource.org/osd) sense, which forbids restrictions on commercial use. We use CC BY-NC deliberately to keep the work freely shareable for the assistive-tech community while reserving commercial rights for the nonprofit.
+> Note on terminology: a **non-commercial** license makes the project **free and source-available**, but it is not "open source" in the strict [OSI](https://opensource.org/osd) sense, which forbids restrictions on commercial use. We use CC BY-NC deliberately to keep the work freely shareable for the assistive-tech community while reserving commercial rights.
 
 ## Disclaimer
 
-Open-source, unfunded, and **preliminary**. Provided **as-is, without warranty**. **No FDA, medical-device, or biocompatibility claims** are made about this device or any component. Some information here is drawn from manufacturer/maker sources rather than peer-reviewed literature. Anyone fabricating or deploying this — especially for vulnerable users or shared/clinical settings — is responsible for their own safety validation, biocompatibility testing, and regulatory compliance in their jurisdiction. See [`DISCLAIMER.md`](./DISCLAIMER.md) and the FDA-compliance notes in [`air-isolator.md`](./air-isolator.md).
+Source-available, unfunded, and **preliminary**. Provided **as-is, without warranty**. **No FDA, medical-device, or biocompatibility claims** are made about this device or any component. Some information here is drawn from manufacturer/maker sources rather than peer-reviewed literature. Anyone fabricating or deploying this — especially for vulnerable users or shared/clinical settings — is responsible for their own safety validation, biocompatibility testing, and regulatory compliance in their jurisdiction. See [`DISCLAIMER.md`](./DISCLAIMER.md) and the FDA-compliance notes in [`air-isolator.md`](./air-isolator.md).

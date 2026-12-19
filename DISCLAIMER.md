@@ -1,6 +1,6 @@
 # Disclaimer
 
-**This is an open-source, unfunded, preliminary project. It is not a certified medical device.**
+**This is a source-available, unfunded, preliminary project. It is not a certified medical device.**
 
 - **As-is, no warranty.** The Low-Cost Air Isolator and all files in this repository are provided as-is, without warranty of any kind, express or implied.
 - **No medical or FDA claims.** The authors make **no** assertion that this device or any component is FDA-cleared, FDA-registered, biocompatibility-certified, or compliant with any medical-device regulation in any jurisdiction. Nothing here is a medical claim or a safety certification.

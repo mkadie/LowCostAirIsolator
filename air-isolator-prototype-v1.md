@@ -1,6 +1,6 @@
 # Air Isolator — Working Prototype v1 (preliminary): Release & Call for Feedback
 
-**Part of:** the SipNPuff **Air Isolator** — a latex-free, user-replaceable membrane that isolates a user's breath (saliva, moisture, pathogens) from the pressure sensor and electronics of a sip-and-puff assistive switch. Open-source, R.O.A.R. / TSSFAA.
+**Part of:** the SipNPuff **Air Isolator** — a latex-free, user-replaceable membrane that isolates a user's breath (saliva, moisture, pathogens) from the pressure sensor and electronics of a sip-and-puff assistive switch. Source-available, R.O.A.R. / TSSFAA.
 
 **Status:** **Working prototype, preliminary.** It screws together and seems to work well in early hands-on use — but it is **not validated**. We want testing, food-safety review, and improvements — from experts, makers, and users alike.
 
@@ -88,4 +88,4 @@ Questions where input would help most:
 
 ## Disclaimer
 
-Open-source, unfunded, and preliminary. Provided **as-is, without warranty**. **No FDA, medical-device, or biocompatibility claims** are made about this device or any component. Some information is drawn from non-peer-reviewed sources. Anyone fabricating or deploying this — especially for vulnerable users or shared/clinical settings — is responsible for their own safety validation, biocompatibility testing, and regulatory compliance in their jurisdiction. Full disclaimer and FDA-compliance notes are in `air-isolator.md`.
+Source-available, unfunded, and preliminary. Provided **as-is, without warranty**. **No FDA, medical-device, or biocompatibility claims** are made about this device or any component. Some information is drawn from non-peer-reviewed sources. Anyone fabricating or deploying this — especially for vulnerable users or shared/clinical settings — is responsible for their own safety validation, biocompatibility testing, and regulatory compliance in their jurisdiction. Full disclaimer and FDA-compliance notes are in `air-isolator.md`.

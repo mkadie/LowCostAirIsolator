@@ -31,7 +31,7 @@ Breath-actuated assistive devices (sip-and-puff switches) expose their pressure 
 | Subject area | Engineering and materials science; Medical / assistive technology (AAC) |
 | Hardware type | Mechanical front-end; isolation barrier for a breath-pressure sensor |
 | Closest commercial analog | Disposable inline bacterial/viral (spirometry) filter; no direct low-cost AAC equivalent |
-| Open-source license | MIT (per SipNPuff repository) |
+| License | CC BY-NC 4.0 (see `LICENSE`) |
 | Cost of materials | ≈ US$0.80 per Unit (≈ US$2.10 including low-volume labor) |
 | Source file repository | github.com/mkadie/LowCostAirIsolator (+ Zenodo DOI to be minted) |
 
@@ -252,7 +252,7 @@ Logistics: HardwareX is open-access with an APC on the order of **US$550** and a
 
 ## Project status, funding & disclaimer
 
-- **Open-source & unfunded.** This is an unfunded, volunteer, open-source assistive-technology project (MIT / R.O.A.R. / TSSFAA). It is provided **as-is**, for community reuse and reproduction.
+- **Source-available & unfunded.** This is an unfunded, volunteer, source-available assistive-technology project (CC BY-NC 4.0 / R.O.A.R. / TSSFAA). It is provided **as-is**, for community reuse and reproduction.
 - **Sources.** Some information here draws on manufacturer datasheets, standards, and **non-peer-reviewed sources** (vendor documentation, maker-community reports) alongside peer-reviewed literature. Claims should be independently verified before being relied on; reference entries are flagged where bibliographic details or peer-review status are unconfirmed.
 - **No medical or FDA claims.** The authors make **no assertion** that this device, the Air Isolator, or any component is FDA-cleared, FDA-registered, biocompatibility-certified, or compliant with any medical-device regulation in any jurisdiction. Nothing here is a medical claim, a safety certification, or a substitute for professional or regulatory evaluation. The hygiene and material guidance is **design intent, not a validated infection-control or biocompatibility protocol.**
 - **Use at your own risk.** Anyone fabricating or deploying this — especially for vulnerable users or clinical/shared settings — is responsible for their own safety validation, biocompatibility testing, and regulatory compliance in their jurisdiction.

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for looking at the Low-Cost Air Isolator. This is an **early, unfunded, open-source** assistive-technology prototype, and we genuinely want feedback — **from experts, makers, and users alike**. Critical, specific input is more useful to us than encouragement.
+Thanks for looking at the Low-Cost Air Isolator. This is an **early, unfunded, source-available** assistive-technology prototype, and we genuinely want feedback — **from experts, makers, and users alike**. Critical, specific input is more useful to us than encouragement.
 
 ## Who we'd like to hear from
 

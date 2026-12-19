@@ -24,7 +24,9 @@ Under the following terms:
     reasonable manner, but not in any way that suggests the licensor endorses you
     or your use.
   - NonCommercial — You may not use the material for commercial purposes without
-    prior written permission. For commercial licensing, contact TSSFAA
+    prior written permission. You can't sell it, or use it commercially,
+    without talking to us. A for-profit care facility needs to license the
+    design or buy licensed devices. For commercial licensing, contact TSSFAA
     (tssfaa.com / main@tssfaa.com).
   - No additional restrictions — You may not apply legal terms or technological
     measures that legally restrict others from doing anything the license permits.
@@ -35,8 +37,7 @@ Notices:
     https://creativecommons.org/licenses/by-nc/4.0/legalcode
     A summary (the "Commons Deed") is at:
     https://creativecommons.org/licenses/by-nc/4.0/
-  - To have GitHub's license picker detect this license, you may replace the text
-    below this line with the complete CC BY-NC 4.0 legal code from the URL above.
+  - The full legal code is also in the LICENSE file in this repository.
 
 NO WARRANTY: The work is provided "as-is", without warranty of any kind, express
 or implied. It makes no medical-device, FDA, or biocompatibility claims. See
