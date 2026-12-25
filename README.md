@@ -50,6 +50,9 @@ The mouthpiece is mouth-adjacent, but the **membrane and tubing are the actual h
 The proposed [Breath Library](https://github.com/mkadie/Assistive_Device_Studies/blob/main/studies/breath-library/README.md) would use one isolator per person. Its page weighs
 a new unit for each person against collecting and disinfecting them.
 
+[Mouthpieces without the waste](https://github.com/mkadie/Assistive_Device_Studies/blob/main/studies/breath-library/MOUTHPIECES.md)
+looks at recycling them at an exhibit, and proposes moving the membrane into the mouthpiece.
+
 ## Feedback & contributing
 
 We'd love feedback from **anyone with relevant expertise**, from **other open-source assistive-device makers**, and above all from **people who use assistive devices**.
