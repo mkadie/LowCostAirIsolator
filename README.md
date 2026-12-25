@@ -30,12 +30,10 @@ A few-cent, latex-free, user-replaceable membrane that fully separates a user's 
 
 See the [fabrication brief](./AirIsolator_Fabrication_Brief.pdf) and [design note](./air-isolator.md) for materials, food safety, and hygiene.
 
-## Souvenir mouthpieces (test design)
+## Souvenir mouthpieces
 
-[![A chicken and a pig](souvenir/souvenir.png)](souvenir/README.md)
-
-*"I kissed a pig and made it talk."* [A chicken and a pig](souvenir/README.md) that hold the finger cot themselves: one person each, no screws,
-no assembly, and they take it home. Checked on a computer, **not yet printed**.
+A test design that holds the finger cot in the mouthpiece itself, shaped like a chicken or a pig for each visitor to keep, lives with the
+[Sip-N-Puff](https://github.com/mkadie/SipNPuff/blob/main/souvenir_mouthpieces/README.md). Not yet printed.
 
 ## Measured specs (V0)
 
