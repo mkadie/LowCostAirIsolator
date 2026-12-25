@@ -30,6 +30,11 @@ A few-cent, latex-free, user-replaceable membrane that fully separates a user's 
 
 See the [fabrication brief](./AirIsolator_Fabrication_Brief.pdf) and [design note](./air-isolator.md) for materials, food safety, and hygiene.
 
+## Souvenir mouthpieces
+
+A test design that holds the finger cot in the mouthpiece itself, shaped like a chicken or a pig for each visitor to keep, lives with the
+[Sip-N-Puff](https://github.com/mkadie/SipNPuff/blob/main/souvenir_mouthpieces/README.md). Not yet printed.
+
 ## Measured specs (V0)
 
 | Part | Bounding box | Mass (PETG) | Watertight? |
